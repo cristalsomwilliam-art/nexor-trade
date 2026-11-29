@@ -4,12 +4,12 @@
 
 ---
 
-## 📥 Download (Windows 64-bit — v1.3.2)
+## 📥 Download (Windows 64-bit — v1.3.3)
 
 Acesse a página de [**Releases**](https://github.com/cristalsomwilliam-art/nexor-trade/releases/latest) e baixe uma das opções abaixo:
 
 - **`NexorTrade.exe`** *(Mais simples — Executável Único)*: apenas baixe e dê dois cliques para abrir.
-- **`NexorTrade-v1.3.2-win64.zip`** *(Versão Portátil — mais rápida para abrir)*: clique com o botão direito no `.zip` → **Extrair Tudo...** para uma pasta no seu PC e só então abra `NexorTrade.exe` dentro da pasta extraída *(não execute direto de dentro do `.zip` fechado)*.
+- **`NexorTrade-v1.3.3-win64.zip`** *(Versão Portátil — mais rápida para abrir)*: clique com o botão direito no `.zip` → **Extrair Tudo...** para uma pasta no seu PC e só então abra `NexorTrade.exe` dentro da pasta extraída *(não execute direto de dentro do `.zip` fechado)*.
 
 > **Observação sobre o Windows SmartScreen:** como o executável é distribuído de forma independente sem certificado pago da Microsoft, o Windows pode exibir um aviso na primeira execução. Clique em **Mais informações** → **Executar assim mesmo**.
 
@@ -17,7 +17,7 @@ Acesse a página de [**Releases**](https://github.com/cristalsomwilliam-art/nexo
 
 ## ✨ Recursos Principais
 
-- **Estabilidade Desktop (v1.3.2):** inicialização GUI sem console (`--windowed`) corrigida e testada diretamente no executável `.EXE`.
+- **Estabilidade Desktop (v1.3.3):** inicialização GUI sem console (`--windowed`) corrigida e testada diretamente no executável `.EXE`.
 - **Bitget Futures (Passphrase Criptografada):** descriptografia automática da Passphrase na consulta de saldo e margem livre reais.
 - **Filtros Anti-Falsos Sinais:** validação de sustentação do gatilho Stormer 123 (bloqueio de pavios de martelo/estrela cadente), trava de conflito macro bidirecional com Bitcoin, filtro rigoroso de exaustão por RSI e banner exclusivo para sinais aprovados (`FIQUE DE FORA` nunca entra no banner).
 - **Ficha Completa da Moeda no Gráfico:** carregamento paralelo (~1,2s) com Mercado 24h, Funding Rate, Open Interest, Long/Short Ratio, Market Cap, FDV, Supply em Circulação, ATH, TVL, EMAs, RSI, ATR, Suporte/Resistência, Força vs BTC, Pontos Fortes e Alertas.
